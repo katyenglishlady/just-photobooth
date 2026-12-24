@@ -582,7 +582,7 @@ special(frame).then(sh=>{if(state.stream&&state.layout==='show'&&id===state.runI
 }
 
 const LAYOUTS = {
-show:{name:"Поле чудес",desc:"Один кадр с Леонидом Якубовичем в студии программы",cols:1,rows:1,sw:1088,sh:612},
+show:{name:"ФОТО С ЯКУБОВИЧЕМ",desc:"Один кадр с Леонидом Якубовичем в студии программы",cols:1,rows:1,sw:1088,sh:612},
     strip4: {name:"Лента на 4 кадра", desc:"Классика фотобудки: четыре кадра сверху вниз", cols:1, rows:4, sw:480, sh:360},
     strip3: {name:"Лента на 3 кадра", desc:"Чуть короче — три кадра подряд", cols:1, rows:3, sw:480, sh:360},
     grid:   {name:"Сетка 2 × 2", desc:"Четыре кадра квадратом — удобно для соцсетей", cols:2, rows:2, sw:480, sh:360},
@@ -668,7 +668,7 @@ $("#cancelOne").hidden=one<0;
     const cellH = Math.round(cellW * .75);
     let cells = ""; for (let i = 0; i < L.cols * L.rows; i++) cells += `<i style="width:${cellW}px;height:${cellH}px"></i>`;
     b.innerHTML = `<div class="mini" style="grid-template-columns:repeat(${L.cols},auto)">${cells}</div><b>${L.name}</b><small>${L.desc}</small>`;
-    if(id==="show"){b.classList.add("show");b.innerHTML='<div><b>Поле чудес</b><small>'+L.desc+'</small></div>';b.prepend(tile);readySet.then(()=>scene(tile.getContext("2d")))}
+    if(id==="show"){b.classList.add("show");b.innerHTML='<div><b>ФОТО С ЯКУБОВИЧЕМ</b><small>'+L.desc+'</small></div>';b.prepend(tile);readySet.then(()=>scene(tile.getContext("2d")))}
     b.addEventListener("click", () => {
       if (state.duo) { exitDuo(); state.shots = []; }
       if (state.layout !== id) state.shots = [];
